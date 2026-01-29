@@ -1,4 +1,6 @@
+import 'package:book_tracking_system_mobile/screens/dashboard/main.dart';
 import 'package:book_tracking_system_mobile/screens/login/main.dart';
+import 'package:book_tracking_system_mobile/screens/scanner/main.dart';
 import 'package:book_tracking_system_mobile/screens/signup/main.dart';
 import 'package:book_tracking_system_mobile/screens/welcome/main.dart';
 import 'package:flutter/material.dart';
@@ -21,8 +23,10 @@ class MyApp extends StatelessWidget {
       initialRoute: '/',
       routes: {
         '/': (context) => const WelcomeScreen(),
-        '/login': (context) => const LoginScreen(),
         '/signup': (context) => const SignUpScreen(),
+        '/login': (context) => const LoginScreen(),
+        '/dashboard': (context) => const DashboardScreen(),
+        '/scanner': (context) => const ScannerScreen(),
       },
     );
   }

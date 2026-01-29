@@ -56,7 +56,17 @@ class SignUpScreen extends StatelessWidget {
               width: double.infinity,
               height: 50,
               child: ElevatedButton(
-                onPressed: () {},
+                onPressed: () {
+                  ScaffoldMessenger.of(context).showSnackBar(
+                      const SnackBar(
+                        content: Text("Successfully created account"),
+                        duration: Duration(seconds: 2),
+                      ),
+                  );
+                  Future.delayed(const Duration(seconds: 2), () {
+                    Navigator.pushReplacementNamed(context, '/login');
+                  });
+                },
                 style: ElevatedButton.styleFrom(
                   backgroundColor: const Color(0xFF6CB7F5),
                   shape: RoundedRectangleBorder(
